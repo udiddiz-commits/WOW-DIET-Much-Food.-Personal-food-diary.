@@ -1,1 +1,1 @@
-# WOW-DIET-Much-Food.-Personal-food-diary.
+# WOW DIET Much Food. Personal food diary.
